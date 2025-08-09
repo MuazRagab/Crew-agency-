@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Crew Agency - وكالة الطاقم</title>
+  <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#0b76ef;
+      --dark:#0b2235;
+      --muted:#6b7280;
+      --bg:#f7fbff;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;font-family:'Almarai',sans-serif;background:var(--bg);color:var(--dark);line-height:1.5;
+    }
+    header{background:white;padding:18px 20px;box-shadow:0 2px 8px rgba(11,34,53,0.06);position:sticky;top:0;z-index:50}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    .nav{display:flex;gap:18px;align-items:center;justify-content:space-between}
+    .brand{font-weight:700;color:var(--accent);font-size:20px}
+    nav a{color:var(--dark);text-decoration:none;margin-left:12px}
+    .hero{display:flex;gap:24px;align-items:center;padding:48px 0}
+    .hero-left{flex:1}
+    .hero h1{margin:0;font-size:32px}
+    .hero p{color:var(--muted);margin:12px 0 20px}
+    .btn{display:inline-block;background:var(--accent);color:white;padding:10px 16px;border-radius:8px;text-decoration:none}
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:28px 0}
+    .card{background:white;padding:18px;border-radius:10px;box-shadow:0 6px 20px rgba(11,34,53,0.06)}
+    .jobs{margin:24px 0}
+    .job{display:flex;justify-content:space-between;align-items:center;padding:12px;border-bottom:1px solid #eef3fb}
+    .apply-btn{background:transparent;border:1px solid var(--accent);color:var(--accent);padding:8px 12px;border-radius:8px;text-decoration:none}
+    footer{padding:26px 0;color:var(--muted)}
+    .grid-2{display:grid;grid-template-columns:1fr 380px;gap:18px}
+    form{background:white;padding:16px;border-radius:10px;box-shadow:0 6px 20px rgba(11,34,53,0.06)}
+    label{display:block;margin:10px 0 6px;font-size:14px}
+    input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eefb}
+    @media(max-width:880px){.grid-2{grid-template-columns:1fr} .hero{flex-direction:column;align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Crew Agency <span style="font-weight:300;color:var(--muted);font-size:13px">وكالة الطاقم</span></div>
+      <nav>
+        <a href="#services">الخدمات</a>
+        <a href="#jobs">الوظايف</a>
+        <a href="#apply">قدم دلوقتي</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h1>نوفّر طاقم محترف للسفن والرحلات البحرية بسرعة وبثقة</h1>
+        <p>تخصصنا في توفير طاقم بحري — قبطان، مهندسين، مضيفين— مع توكيد خلفيات، شهادات ومرونة للتعاقد القصير والطويل.</p>
+        <a class="btn" href="#apply">قدم للوظايف</a>
+      </div>
+      <div style="width:360px">
+        <div class="card">
+          <strong>لماذا تختارنا؟</strong>
+          <ul style="padding-left:16px;margin-top:10px;color:var(--muted)">
+            <li>توثيق كامل للشهادات</li>
+            <li>فلترة وخبرة اختيار الطاقم</li>
+            <li>دعم تعاقدي وHR</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>خدماتنا</h2>
+      <div class="features">
+        <div class="card">
+          <h3>توظيف طاقم بحري</h3>
+          <p style="color:var(--muted)">اختيار مرشحين مؤهلين وفق معايير السلامة وSERT.</p>
+        </div>
+        <div class="card">
+          <h3>فحوصات وخلفيات</h3>
+          <p style="color:var(--muted)">تحقق من الوثائق والشهادات والسجلات.</p>
+        </div>
+        <div class="card">
+          <h3>إدارة عقود</h3>
+          <p style="color:var(--muted)">عقود واضحة، رواتب، وتحويلات بنكية آمنة.</p>
+        </div>
+        <div class="card">
+          <h3>تدريب وتطوير</h3>
+          <p style="color:var(--muted)">دورات قصيرة لرفع كفاءة الطاقم.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="jobs" class="jobs">
+      <h2>الوظايف المتاحة</h2>
+      <div class="card">
+        <div class="job">
+          <div>
+            <strong>قبطان — Yacht</strong><br><small style="color:var(--muted)">سنوات خبرة: 5+</small>
+          </div>
+          <div>
+            <a class="apply-btn" href="#apply">قدم</a>
+          </div>
+        </div>
+
+        <div class="job">
+          <div>
+            <strong>مهندس أول — Engine</strong><br><small style="color:var(--muted)">خبرة في محركات ديزل</small>
+          </div>
+          <div><a class="apply-btn" href="#apply">قدم</a></div>
+        </div>
+
+        <div class="job">
+          <div>
+            <strong>مضيف/مضيفة استقبال</strong><br><small style="color:var(--muted)">مهارات خدمة عملاء ولغات ميزة</small>
+          </div>
+          <div><a class="apply-btn" href="#apply">قدم</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="apply" style="margin-top:24px">
+      <h2>قدّم الآن</h2>
+      <div class="grid-2">
+        <div>
+          <div class="card">
+            <p style="color:var(--muted)">لو مهتم تتقدم: املأ البيانات، ارفق السيرة والشهادات. هنتواصل معاك خلال 48 ساعة.</p>
+            <ol style="color:var(--muted)">
+              <li>اختار الوظيفة</li>
+              <li>حط CV + شهادات</li>
+              <li>نقوم بالمقابلة والمراجعة</li>
+            </ol>
+          </div>
+        </div>
+
+        <div>
+          <form onsubmit="submitForm(event)">
+            <label for="name">الاسم الكامل</label>
+            <input id="name" required placeholder="مثال: محمد علي">
+
+            <label for="role">الوظيفة اللي مهتم بيها</label>
+            <select id="role">
+              <option>قبطان</option>
+              <option>مهندس</option>
+              <option>مضيف/مضيفة</option>
+              <option>أخرى</option>
+            </select>
+
+            <label for="phone">رقم التليفون</label>
+            <input id="phone" required placeholder="+20 ...">
+
+            <label for="email">الإيميل</label>
+            <input id="email" type="email" required placeholder="example@mail.com">
+
+            <label for="cv">لينك للسيرة الذاتية / ملف</label>
+            <input id="cv" placeholder="رابط Google Drive أو Dropbox">
+
+            <label for="notes">ملاحظات قصيرة</label>
+            <textarea id="notes" rows="3" placeholder="خبرة، شهادات، توافر..."></textarea>
+
+            <div style="margin-top:12px;display:flex;gap:8px;justify-content:flex-start;">
+              <button class="btn" type="submit">ارسل الطلب</button>
+              <a class="apply-btn" href="mailto:your@agency.com?subject=تقديم%20وظيفة%20في%20Crew%20Agency">ابعت ايميل مباشر</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:30px">
+      <h2>تواصل معنا</h2>
+      <div class="card" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+        <div style="flex:1">
+          <p><strong>المكتب الرئيسي</strong><br>الأقصر - مصر</p>
+          <p><strong>تليفون:</strong> +20 100 000 0000</p>
+          <p><strong>ايميل:</strong> your@agency.com</p>
+        </div>
+        <div style="min-width:240px">
+          <form onsubmit="contactSend(event)">
+            <label for="cname">اسمك</label>
+            <input id="cname" required>
+            <label for="cmsg">الرسالة</label>
+            <textarea id="cmsg" rows="3" required></textarea>
+            <div style="margin-top:10px">
+              <button class="btn" type="submit">ابعت رسالة</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+        <div style="font-weight:700">Crew Agency</div>
+        <div style="color:var(--muted)">حقوق الملكية © <span id="year"></span> كل الحقوق محفوظة</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function submitForm(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const role = document.getElementById('role').value;
+      const phone = document.getElementById('phone').value;
+      const email = document.getElementById('email').value;
+      const cv = document.getElementById('cv').value;
+      const notes = document.getElementById('notes').value;
+      const subject = encodeURIComponent('تقديم لوظيفة: ' + role + ' - ' + name);
+      const body = encodeURIComponent(
+        `الاسم: ${name}\nالوظيفة: ${role}\nالتليفون: ${phone}\nالايميل: ${email}\nCV: ${cv}\nملاحظات: ${notes}`
+      );
+      window.location.href = `mailto:your@agency.com?subject=${subject}&body=${body}`;
+    }
+
+    function contactSend(e){
+      e.preventDefault();
+      const name = document.getElementById('cname').value;
+      const msg = document.getElementById('cmsg').value;
+      const subject = encodeURIComponent('رسالة من ' + name);
+      const body = encodeURIComponent(msg);
+      window.location.href = `mailto:your@agency.com?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
